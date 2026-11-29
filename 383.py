@@ -1,10 +1,8 @@
-a=input()
-b=input()
-c=0
-for i in a:
-    if i in b:
-        c+=1
-if c==len(a):
-    print("true")
-else:
-    print("false")
+a = input()
+b = input()
+result = "true"
+for ch in a:
+    if a.count(ch) > b.count(ch):
+        result = "false"
+        break
+print(result)
