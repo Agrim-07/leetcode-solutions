@@ -2,14 +2,6 @@ a=input()
 b=input()
 c=len(a)
 d=len(b)
-e=0
-if c==d:
-    for i in range(c):
-        for j in range(d):
-            if i==j:
-                e+=1
-                continue
-if e==c:
-    print("true")
-else:
-    print("false")
+dict1 = {}
+for i in range(26):
+    dict1[chr(97 + i)] = 0
