@@ -3,7 +3,7 @@ b=len(a)
 c=0
 i=0
 j=b-1
-a=a.lower()
+a.lower()
 while i<j:
     if a[i].isalnum():
         if a[j].isalnum():
