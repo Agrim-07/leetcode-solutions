@@ -16,7 +16,7 @@ int main()
     int l=0;
     while(1)
     {
-        if (j<=n)
+        if (j<n)
         {
             if (i%a==0)
             {
@@ -26,7 +26,7 @@ int main()
                 continue;
             }
         }
-        if (k<=n)
+        if (k<n)
         {
             if (i%b==0)
             {
@@ -36,7 +36,7 @@ int main()
                 continue;
             }
         }
-        if (l<=n)
+        if (l<n)
         {
             if (i%c==0)
             {
